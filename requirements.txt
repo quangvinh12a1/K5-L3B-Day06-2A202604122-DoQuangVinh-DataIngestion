@@ -1,0 +1,6 @@
+# Phiên bản đã dùng khi chạy (đầy đủ: requirements.lock.txt)
+chromadb==1.5.9
+sentence-transformers==6.3.0
+pypdf==6.21.4
+pymupdf==2.2
+python-dotenv>=1,<2

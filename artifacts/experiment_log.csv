@@ -1,4 +1,4 @@
 strategy,chunking,chunk_size,overlap,metadata,filter,vectorizer,hypothesis,dev_hit1,dev_hit3,test_hit1,test_hit3,notes
-A,,,,,,,,,,,,
-B,,,,,,,,,,,,
-C,,,,,,,,,,,,
+A,fixed_size theo ký tự trong từng trang,500,50,"document_id, source, page, chapter, chapter_title, section, article, article_title",không,paraphrase-multilingual-MiniLM-L12-v2 (384d) + Chroma cosine,,,,,,"450 chunk; 230/450 dài hơn 128 token nên bị model cắt khi embed. Học viên chọn giữ 500/50 (2026-12-02), trước khi có benchmark."
+B,by_structure: gom khoản/điểm cùng Điều trong từng trang; cắt ở Chương/Mục/Điều,600 (tối đa),0,giống A,không,giống A,,,,,,"489 chunk; 153/489 dài hơn 128 token. Học viên chọn giữ tối đa 600 (2026-12-02), trước khi có benchmark."
+C,giống B (dùng lại collection B),600 (tối đa),0,giống A,where chapter = giá trị filter của câu hỏi (chỉ khi câu có filter),giống A,,,,,,Cùng 489 chunk/collection với B; chỉ khác where-filter theo chapter.

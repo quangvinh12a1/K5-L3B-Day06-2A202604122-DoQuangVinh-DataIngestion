@@ -1,0 +1,10 @@
+{
+  "pdf": "data/raw/45.signed.pdf",
+  "tesseract": "tesseract v5.4.0.20240606",
+  "lang": "vie",
+  "traineddata": "tessdata_best/vie",
+  "dpi": 300,
+  "psm": 4,
+  "pages": 83,
+  "total_seconds": 756.2
+}

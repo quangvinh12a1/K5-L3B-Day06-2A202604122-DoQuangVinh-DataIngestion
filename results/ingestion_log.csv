@@ -1,0 +1,84 @@
+document_id,page,raw_chars,normalized_chars,paragraphs,dropped_lines,dropped_detail,articles_started,structure_notes,status
+blld2019,1,1752,1488,11,4,signature: Ký bởi: Cổng Thông tin điện tử Chính phủ || signature: Email: thongtinchinhphu@chinhphu.vn || signature: Lê Cơ quan: Văn phòng Chính phủ || signature: (CÔNG THÔNG TỊN ĐIỆN TỦ CHÍNH PHÙ Thời gian ký: 12.12.2019 16:29:24 +07:00,1 2 3,chapter I (OCR: 'Chương I') -> NHỮNG QUY ĐỊNH CHUNG,content
+blld2019,2,2683,2615,10,1,junk: .,4,,content
+blld2019,3,2424,2348,16,2,junk: . || junk: v.,5,,content
+blld2019,4,2388,2302,16,2,"junk: š , || junk: 4",6 7,,content
+blld2019,5,2235,2151,18,2,"junk: , || junk: $",8 9 10,"chapter II (OCR: 'Chương HU') -> VIỆC LÀM, TUYẾN DỤNG VÀ QUẦN LÝ LAO ĐỘNG",content
+blld2019,6,2110,2039,15,0,,11 12 13 14,chapter III (OCR: 'Chương II') -> HỢP ĐÔNG LAO ĐỘNG,content
+blld2019,7,2522,2437,16,1,junk: Ss,15 16 17 18,,content
+blld2019,8,2531,2451,18,1,junk: 8,19 20,,content
+blld2019,9,2225,2152,17,0,,21 22,,content
+blld2019,10,2268,2181,13,1,junk: 10,23 24 25 26 27,,content
+blld2019,11,2662,2584,9,1,junk: Ti,28 29,,content
+blld2019,12,2353,2275,16,1,junk: 12,30 31 32,,content
+blld2019,13,2149,2080,16,1,junk: 13,33 34,,content
+blld2019,14,2056,1981,15,1,junk: 14,35,,content
+blld2019,15,2490,2413,13,1,junk: 15,36,,content
+blld2019,16,2178,2094,14,1,junk: l6,37 38 39 40 41,,content
+blld2019,17,2433,2359,13,1,junk: 17,42,,content
+blld2019,18,2633,2548,16,2,junk: 18 || junk: 4,43 44 45,,content
+blld2019,19,2700,2628,13,1,junk: 19,46 47 48,,content
+blld2019,20,2225,2143,19,1,junk: 20,49 50 51,,content
+blld2019,21,2323,2232,18,3,junk: . || junk: 21 || junk: `,52 53,,content
+blld2019,22,2386,2300,19,1,junk: 22,54 55 56,,content
+blld2019,23,2215,2135,16,1,junk: 23,57 58 59,chapter IV (OCR: 'Chương IV') -> GIÁO DỤC NGHÈ NGHIỆP VÀ PHÁT TRIỀN KỸ NĂ,content
+blld2019,24,2538,2475,11,1,junk: 24,60 61,,content
+blld2019,25,2121,2058,16,1,junk: 25,62 63,"chapter V (OCR: 'Chương V') -> ĐÓI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG",content
+blld2019,26,1899,1821,17,1,junk: 26,64 65 66,,content
+blld2019,27,2360,2274,17,1,junk: 27,67 68 69,,content
+blld2019,28,2761,2689,7,1,junk: 28,70,,content
+blld2019,29,2433,2363,12,1,junk: 29,71 72,,content
+blld2019,30,2459,2376,15,1,junk: 30,73 74 75,,content
+blld2019,31,2833,2752,10,1,junk: 31,76,,content
+blld2019,32,2730,2659,11,1,junk: 32,77 78 79 80,,content
+blld2019,33,2724,2653,10,1,junk: 33,81 82 83,,content
+blld2019,34,2483,2404,14,1,junk: 34,84 85 86,,content
+blld2019,35,2223,2142,15,1,junk: 35,87 88 89 90 91 92,chapter VI (OCR: 'Chương VI') -> TIỀN LƯƠNG .,content
+blld2019,36,2533,2454,15,1,junk: 36,93 94 95 96,,content
+blld2019,37,2536,2452,15,2,junk: m || junk: 37,97 98,,content
+blld2019,38,2532,2456,12,1,junk: 38,99 100 101,,content
+blld2019,39,2175,2099,15,1,junk: 39,102 103 104 105,"chapter VII (OCR: 'Chương VH') -> THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHÍ NGƠI",content
+blld2019,40,2315,2233,16,1,junk: 40,106 107 108,,content
+blld2019,41,2023,1947,15,1,junk: 41,109 110 111 112,,content
+blld2019,42,2498,2409,17,2,junk: 42 || junk: `,113 114,,content
+blld2019,43,2090,2021,12,1,junk: 43,115 116 117,"chapter VIII (OCR: 'Chương VHI') -> KỶ LUẬT LAO ĐỘNG, TRÁCH NHIỆM VẬT CHẤT",content
+blld2019,44,2226,2144,19,1,junk: 44,118 119,,content
+blld2019,45,2163,2079,17,1,junk: 45,120 121 122,,content
+blld2019,46,2137,2050,18,1,junk: 46,123 124 125,,content
+blld2019,47,2714,2631,13,1,junk: 47.,126 127 128,,content
+blld2019,48,2279,2208,10,1,junk: 48,129 130 131 132,"chapter IX (OCR: 'Chương IX') -> AN TOÀN, VỆ SINH LAO ĐỘNG",content
+blld2019,49,2238,2169,16,1,junk: 49,133 134 135 136,chapter X (OCR: 'Chương X') -> NHỮNG QUY ĐỊNH RIÊNG ĐÓI VỚI LAO ĐỘNG NỮ,content
+blld2019,50,2521,2441,12,3,junk: 50. || junk: z || junk: ^T,137 138,,content
+blld2019,51,2516,2452,9,1,junk: 51,139 140,,content
+blld2019,52,1898,1829,14,1,junk: 52 Ỹ,141 142 143 144,chapter XI (OCR: 'Chương XI') -> NHỮNG QUY ĐỊNH RIÊNG ĐÔI VỚI LAO ĐỘNG. C,content
+blld2019,53,2489,2406,16,1,junk: 53,145 146 147,,content
+blld2019,54,1996,1908,23,1,junk: 54,148 149,,content
+blld2019,55,2374,2297,13,1,junk: 55,150 151,,content
+blld2019,56,2628,2555,15,1,junk: 56,152 153 154,,content
+blld2019,57,2128,2048,18,1,junk: 57,155 156 157 158,,content
+blld2019,58,2261,2173,15,2,junk: 58 || junk: 3,159 160 161 162,,content
+blld2019,59,2154,2070,18,1,junk: 59,163 164 165 166,,content
+blld2019,60,2520,2455,10,1,junk: 60,167 168 169,"chapter XII (OCR: 'Chương XH') -> BẢO HIẾM XÃ HỘI, BẢO HIỂM Y TẾ, BẢO HIẾM",content
+blld2019,61,2354,2284,15,1,junk: 61,170 171 172,chapter XIII (OCR: 'Chương XHUI') -> TÔ CHỨC ĐẠI DIỆN NGƯỜI LAO ĐỘNG TẠI CƠ S,content
+blld2019,62,2452,2380,10,1,junk: 62,173 174,,content
+blld2019,63,2535,2439,16,2,junk: ` || junk: 63,175 176,,content
+blld2019,64,2512,2444,12,1,junk: 64,177 178,,content
+blld2019,65,2161,2083,13,2,junk: Na || junk: 65,179,chapter XIV (OCR: 'Chương XIV') -> GIẢI QUYẾT TRANH CHẮP LAO ĐỘNG,content
+blld2019,66,2325,2248,14,2,junk: 66 || junk: $,180 181,,content
+blld2019,67,2334,2253,17,1,junk: 67.,182 183 184 185,,content
+blld2019,68,2310,2236,11,1,junk: 68,186,,content
+blld2019,69,2210,2121,16,2,junk: ss || junk: 69,187 188,,content
+blld2019,70,2666,2588,11,1,junk: 70,189,,content
+blld2019,71,2342,2261,15,1,junk: 71,190 191 192,,content
+blld2019,72,2591,2520,12,1,junk: 72,193 194,,content
+blld2019,73,2265,2191,13,1,junk: 73,195 196 197,,content
+blld2019,74,2474,2398,12,1,junk: 74,198 199 200,,content
+blld2019,75,2476,2413,18,2,junk: x. || junk: 75,201 202 203,,content
+blld2019,76,2405,2301,22,2,junk: 76 ' || junk: `,204 205 206 207,,content
+blld2019,77,2774,2682,16,1,junk: 77,208 209 210 211,,content
+blld2019,78,2171,2105,16,1,junk: 78,212 213 214,"chapter XV (OCR: 'Chương XV') -> QUẢN LÝ NHÀ NƯỚC VỀ LAO ĐỘNG || chapter XVI (OCR: 'Chương XVI') -> ‹ THANH TRA LAO ĐỘNG, XU LÝ VI PHẠM PHÁP",content
+blld2019,79,2367,2279,12,2,junk: <5 || junk: 79,215 216 217,,content
+blld2019,80,2319,2239,13,1,junk: 80,218 219,chapter XVII (OCR: 'Chương XVH') -> ĐIỀU KHOẢN THỊ HÀNH || bỏ qua heading Điều 54 (đang ở Điều 219),content
+blld2019,81,2561,2488,14,1,junk: 81,,bỏ qua heading Điều 55 (đang ở Điều 219),content
+blld2019,82,2734,2652,12,1,junk: 82,,bỏ qua heading Điều 32 (đang ở Điều 219),content
+blld2019,83,1280,1227,7,2,junk: . || junk: 83,220,,content

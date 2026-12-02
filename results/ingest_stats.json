@@ -1,0 +1,74 @@
+{
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dimensions": 384,
+  "read_normalize_seconds": 0.07,
+  "strategies": {
+    "A": {
+      "collection": "blld2019_A_fixed500",
+      "chunks": 450,
+      "total_chars": 207618,
+      "len_min": 51,
+      "len_median": 500.0,
+      "len_mean": 461.4,
+      "len_max": 500,
+      "chunk_seconds": 0.01,
+      "embed_seconds": 18.39,
+      "upsert_seconds": 2.15,
+      "first_upsert": {
+        "before": 450,
+        "after": 450,
+        "stale_deleted": 0,
+        "new_ids": 0
+      },
+      "reingest_check": {
+        "before": 450,
+        "after": 450,
+        "stale_deleted": 0,
+        "new_ids": 0
+      },
+      "reingest_no_duplicates": true,
+      "truncation": {
+        "max_seq_length": 128,
+        "chunks": 450,
+        "truncated": 230,
+        "token_median": 129,
+        "token_max": 164
+      },
+      "cost_usd": 0
+    },
+    "B": {
+      "collection": "blld2019_B_structure600",
+      "chunks": 489,
+      "total_chars": 189014,
+      "len_min": 27,
+      "len_median": 407,
+      "len_mean": 386.5,
+      "len_max": 600,
+      "chunk_seconds": 0.01,
+      "embed_seconds": 17.08,
+      "upsert_seconds": 2.24,
+      "first_upsert": {
+        "before": 487,
+        "after": 489,
+        "stale_deleted": 1,
+        "new_ids": 3
+      },
+      "reingest_check": {
+        "before": 489,
+        "after": 489,
+        "stale_deleted": 0,
+        "new_ids": 0
+      },
+      "reingest_no_duplicates": true,
+      "truncation": {
+        "max_seq_length": 128,
+        "chunks": 489,
+        "truncated": 153,
+        "token_median": 105,
+        "token_max": 174
+      },
+      "cost_usd": 0
+    }
+  },
+  "total_seconds": 62.46
+}

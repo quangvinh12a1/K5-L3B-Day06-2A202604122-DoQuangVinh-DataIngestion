@@ -1,0 +1,1078 @@
+{
+  "document_id": "blld2019",
+  "title": "Bộ luật Lao động (Bộ luật số 45/2019/QH14)",
+  "law_number": "45/2019/QH14",
+  "issued_by": "Quốc hội",
+  "issued_date_in_document": "Thông qua ngày 20/11/2019 (theo trang chi tiết trên cổng văn bản Chính phủ)",
+  "document_type": "bo_luat",
+  "language": "vi",
+  "year": 2019,
+  "source_page_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=198540",
+  "source_file_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/12/45.signed.pdf",
+  "local_path": "data/raw/45.signed.pdf",
+  "sha256": "a0c0fcc3b9e040bcdcab70191f0ab95952183be94a6f5bc6424e8d3e85697139",
+  "accessed_at": "2026-12-01",
+  "version_note": "Bản gốc 2019 do Cổng TTĐT Chính phủ ký số ngày 12/12/2019. KHÔNG phải văn bản hợp nhất; các sửa đổi sau 2019 không có trong corpus.",
+  "license_or_permission": "Văn bản quy phạm pháp luật thuộc nhóm không được bảo hộ quyền tác giả theo Điều 15 Luật Sở hữu trí tuệ. File lấy từ cổng văn bản chính thức của Chính phủ; không chứa dữ liệu cá nhân ngoài chữ ký số của cơ quan.",
+  "format": "PDF scan (ảnh, không có lớp text) — trích text bằng OCR Tesseract",
+  "physical_pages": 83,
+  "content_pages_counted": 83,
+  "counting_rule": "Trang được tính khi sau chuẩn hóa còn >= 500 ký tự và chứa ít nhất một phần của một Điều; trang chỉ có chữ ký/thể thức bị loại. Xem results/ingestion_log.csv.",
+  "pages": [
+    {
+      "page": 1,
+      "counted": true,
+      "chars": 1488,
+      "ocr_mean_conf": 94.6,
+      "chapter_at_start": null,
+      "articles_started": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "page": 2,
+      "counted": true,
+      "chars": 2615,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "I",
+      "articles_started": [
+        4
+      ]
+    },
+    {
+      "page": 3,
+      "counted": true,
+      "chars": 2348,
+      "ocr_mean_conf": 95.8,
+      "chapter_at_start": "I",
+      "articles_started": [
+        5
+      ]
+    },
+    {
+      "page": 4,
+      "counted": true,
+      "chars": 2302,
+      "ocr_mean_conf": 94.8,
+      "chapter_at_start": "I",
+      "articles_started": [
+        6,
+        7
+      ]
+    },
+    {
+      "page": 5,
+      "counted": true,
+      "chars": 2151,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "I",
+      "articles_started": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "page": 6,
+      "counted": true,
+      "chars": 2039,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "II",
+      "articles_started": [
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "page": 7,
+      "counted": true,
+      "chars": 2437,
+      "ocr_mean_conf": 95.8,
+      "chapter_at_start": "III",
+      "articles_started": [
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "page": 8,
+      "counted": true,
+      "chars": 2451,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "III",
+      "articles_started": [
+        19,
+        20
+      ]
+    },
+    {
+      "page": 9,
+      "counted": true,
+      "chars": 2152,
+      "ocr_mean_conf": 95.4,
+      "chapter_at_start": "III",
+      "articles_started": [
+        21,
+        22
+      ]
+    },
+    {
+      "page": 10,
+      "counted": true,
+      "chars": 2181,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "III",
+      "articles_started": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "page": 11,
+      "counted": true,
+      "chars": 2584,
+      "ocr_mean_conf": 94.8,
+      "chapter_at_start": "III",
+      "articles_started": [
+        28,
+        29
+      ]
+    },
+    {
+      "page": 12,
+      "counted": true,
+      "chars": 2275,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "III",
+      "articles_started": [
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "page": 13,
+      "counted": true,
+      "chars": 2080,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "III",
+      "articles_started": [
+        33,
+        34
+      ]
+    },
+    {
+      "page": 14,
+      "counted": true,
+      "chars": 1981,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "III",
+      "articles_started": [
+        35
+      ]
+    },
+    {
+      "page": 15,
+      "counted": true,
+      "chars": 2413,
+      "ocr_mean_conf": 95.9,
+      "chapter_at_start": "III",
+      "articles_started": [
+        36
+      ]
+    },
+    {
+      "page": 16,
+      "counted": true,
+      "chars": 2094,
+      "ocr_mean_conf": 95.1,
+      "chapter_at_start": "III",
+      "articles_started": [
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    {
+      "page": 17,
+      "counted": true,
+      "chars": 2359,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "III",
+      "articles_started": [
+        42
+      ]
+    },
+    {
+      "page": 18,
+      "counted": true,
+      "chars": 2548,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "III",
+      "articles_started": [
+        43,
+        44,
+        45
+      ]
+    },
+    {
+      "page": 19,
+      "counted": true,
+      "chars": 2628,
+      "ocr_mean_conf": 95.8,
+      "chapter_at_start": "III",
+      "articles_started": [
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "page": 20,
+      "counted": true,
+      "chars": 2143,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "III",
+      "articles_started": [
+        49,
+        50,
+        51
+      ]
+    },
+    {
+      "page": 21,
+      "counted": true,
+      "chars": 2232,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "III",
+      "articles_started": [
+        52,
+        53
+      ]
+    },
+    {
+      "page": 22,
+      "counted": true,
+      "chars": 2300,
+      "ocr_mean_conf": 96.0,
+      "chapter_at_start": "III",
+      "articles_started": [
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "page": 23,
+      "counted": true,
+      "chars": 2135,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "III",
+      "articles_started": [
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "page": 24,
+      "counted": true,
+      "chars": 2475,
+      "ocr_mean_conf": 96.3,
+      "chapter_at_start": "IV",
+      "articles_started": [
+        60,
+        61
+      ]
+    },
+    {
+      "page": 25,
+      "counted": true,
+      "chars": 2058,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "IV",
+      "articles_started": [
+        62,
+        63
+      ]
+    },
+    {
+      "page": 26,
+      "counted": true,
+      "chars": 1821,
+      "ocr_mean_conf": 95.1,
+      "chapter_at_start": "V",
+      "articles_started": [
+        64,
+        65,
+        66
+      ]
+    },
+    {
+      "page": 27,
+      "counted": true,
+      "chars": 2274,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "V",
+      "articles_started": [
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "page": 28,
+      "counted": true,
+      "chars": 2689,
+      "ocr_mean_conf": 94.7,
+      "chapter_at_start": "V",
+      "articles_started": [
+        70
+      ]
+    },
+    {
+      "page": 29,
+      "counted": true,
+      "chars": 2363,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "V",
+      "articles_started": [
+        71,
+        72
+      ]
+    },
+    {
+      "page": 30,
+      "counted": true,
+      "chars": 2376,
+      "ocr_mean_conf": 95.2,
+      "chapter_at_start": "V",
+      "articles_started": [
+        73,
+        74,
+        75
+      ]
+    },
+    {
+      "page": 31,
+      "counted": true,
+      "chars": 2752,
+      "ocr_mean_conf": 95.9,
+      "chapter_at_start": "V",
+      "articles_started": [
+        76
+      ]
+    },
+    {
+      "page": 32,
+      "counted": true,
+      "chars": 2659,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "V",
+      "articles_started": [
+        77,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "page": 33,
+      "counted": true,
+      "chars": 2653,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "V",
+      "articles_started": [
+        81,
+        82,
+        83
+      ]
+    },
+    {
+      "page": 34,
+      "counted": true,
+      "chars": 2404,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "V",
+      "articles_started": [
+        84,
+        85,
+        86
+      ]
+    },
+    {
+      "page": 35,
+      "counted": true,
+      "chars": 2142,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "V",
+      "articles_started": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92
+      ]
+    },
+    {
+      "page": 36,
+      "counted": true,
+      "chars": 2454,
+      "ocr_mean_conf": 96.1,
+      "chapter_at_start": "VI",
+      "articles_started": [
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "page": 37,
+      "counted": true,
+      "chars": 2452,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "VI",
+      "articles_started": [
+        97,
+        98
+      ]
+    },
+    {
+      "page": 38,
+      "counted": true,
+      "chars": 2456,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "VI",
+      "articles_started": [
+        99,
+        100,
+        101
+      ]
+    },
+    {
+      "page": 39,
+      "counted": true,
+      "chars": 2099,
+      "ocr_mean_conf": 94.6,
+      "chapter_at_start": "VI",
+      "articles_started": [
+        102,
+        103,
+        104,
+        105
+      ]
+    },
+    {
+      "page": 40,
+      "counted": true,
+      "chars": 2233,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "VII",
+      "articles_started": [
+        106,
+        107,
+        108
+      ]
+    },
+    {
+      "page": 41,
+      "counted": true,
+      "chars": 1947,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "VII",
+      "articles_started": [
+        109,
+        110,
+        111,
+        112
+      ]
+    },
+    {
+      "page": 42,
+      "counted": true,
+      "chars": 2409,
+      "ocr_mean_conf": 95.9,
+      "chapter_at_start": "VII",
+      "articles_started": [
+        113,
+        114
+      ]
+    },
+    {
+      "page": 43,
+      "counted": true,
+      "chars": 2021,
+      "ocr_mean_conf": 95.1,
+      "chapter_at_start": "VII",
+      "articles_started": [
+        115,
+        116,
+        117
+      ]
+    },
+    {
+      "page": 44,
+      "counted": true,
+      "chars": 2144,
+      "ocr_mean_conf": 95.8,
+      "chapter_at_start": "VIII",
+      "articles_started": [
+        118,
+        119
+      ]
+    },
+    {
+      "page": 45,
+      "counted": true,
+      "chars": 2079,
+      "ocr_mean_conf": 95.8,
+      "chapter_at_start": "VIII",
+      "articles_started": [
+        120,
+        121,
+        122
+      ]
+    },
+    {
+      "page": 46,
+      "counted": true,
+      "chars": 2050,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "VIII",
+      "articles_started": [
+        123,
+        124,
+        125
+      ]
+    },
+    {
+      "page": 47,
+      "counted": true,
+      "chars": 2631,
+      "ocr_mean_conf": 96.0,
+      "chapter_at_start": "VIII",
+      "articles_started": [
+        126,
+        127,
+        128
+      ]
+    },
+    {
+      "page": 48,
+      "counted": true,
+      "chars": 2208,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "VIII",
+      "articles_started": [
+        129,
+        130,
+        131,
+        132
+      ]
+    },
+    {
+      "page": 49,
+      "counted": true,
+      "chars": 2169,
+      "ocr_mean_conf": 95.2,
+      "chapter_at_start": "IX",
+      "articles_started": [
+        133,
+        134,
+        135,
+        136
+      ]
+    },
+    {
+      "page": 50,
+      "counted": true,
+      "chars": 2441,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "X",
+      "articles_started": [
+        137,
+        138
+      ]
+    },
+    {
+      "page": 51,
+      "counted": true,
+      "chars": 2452,
+      "ocr_mean_conf": 95.9,
+      "chapter_at_start": "X",
+      "articles_started": [
+        139,
+        140
+      ]
+    },
+    {
+      "page": 52,
+      "counted": true,
+      "chars": 1829,
+      "ocr_mean_conf": 95.4,
+      "chapter_at_start": "X",
+      "articles_started": [
+        141,
+        142,
+        143,
+        144
+      ]
+    },
+    {
+      "page": 53,
+      "counted": true,
+      "chars": 2406,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        145,
+        146,
+        147
+      ]
+    },
+    {
+      "page": 54,
+      "counted": true,
+      "chars": 1908,
+      "ocr_mean_conf": 94.5,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        148,
+        149
+      ]
+    },
+    {
+      "page": 55,
+      "counted": true,
+      "chars": 2297,
+      "ocr_mean_conf": 95.4,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        150,
+        151
+      ]
+    },
+    {
+      "page": 56,
+      "counted": true,
+      "chars": 2555,
+      "ocr_mean_conf": 95.9,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        152,
+        153,
+        154
+      ]
+    },
+    {
+      "page": 57,
+      "counted": true,
+      "chars": 2048,
+      "ocr_mean_conf": 95.4,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        155,
+        156,
+        157,
+        158
+      ]
+    },
+    {
+      "page": 58,
+      "counted": true,
+      "chars": 2173,
+      "ocr_mean_conf": 94.5,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        159,
+        160,
+        161,
+        162
+      ]
+    },
+    {
+      "page": 59,
+      "counted": true,
+      "chars": 2070,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        163,
+        164,
+        165,
+        166
+      ]
+    },
+    {
+      "page": 60,
+      "counted": true,
+      "chars": 2455,
+      "ocr_mean_conf": 95.7,
+      "chapter_at_start": "XI",
+      "articles_started": [
+        167,
+        168,
+        169
+      ]
+    },
+    {
+      "page": 61,
+      "counted": true,
+      "chars": 2284,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "XII",
+      "articles_started": [
+        170,
+        171,
+        172
+      ]
+    },
+    {
+      "page": 62,
+      "counted": true,
+      "chars": 2380,
+      "ocr_mean_conf": 95.0,
+      "chapter_at_start": "XIII",
+      "articles_started": [
+        173,
+        174
+      ]
+    },
+    {
+      "page": 63,
+      "counted": true,
+      "chars": 2439,
+      "ocr_mean_conf": 95.1,
+      "chapter_at_start": "XIII",
+      "articles_started": [
+        175,
+        176
+      ]
+    },
+    {
+      "page": 64,
+      "counted": true,
+      "chars": 2444,
+      "ocr_mean_conf": 96.2,
+      "chapter_at_start": "XIII",
+      "articles_started": [
+        177,
+        178
+      ]
+    },
+    {
+      "page": 65,
+      "counted": true,
+      "chars": 2083,
+      "ocr_mean_conf": 95.1,
+      "chapter_at_start": "XIII",
+      "articles_started": [
+        179
+      ]
+    },
+    {
+      "page": 66,
+      "counted": true,
+      "chars": 2248,
+      "ocr_mean_conf": 96.0,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        180,
+        181
+      ]
+    },
+    {
+      "page": 67,
+      "counted": true,
+      "chars": 2253,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        182,
+        183,
+        184,
+        185
+      ]
+    },
+    {
+      "page": 68,
+      "counted": true,
+      "chars": 2236,
+      "ocr_mean_conf": 95.9,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        186
+      ]
+    },
+    {
+      "page": 69,
+      "counted": true,
+      "chars": 2121,
+      "ocr_mean_conf": 94.8,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        187,
+        188
+      ]
+    },
+    {
+      "page": 70,
+      "counted": true,
+      "chars": 2588,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        189
+      ]
+    },
+    {
+      "page": 71,
+      "counted": true,
+      "chars": 2261,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        190,
+        191,
+        192
+      ]
+    },
+    {
+      "page": 72,
+      "counted": true,
+      "chars": 2520,
+      "ocr_mean_conf": 95.5,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        193,
+        194
+      ]
+    },
+    {
+      "page": 73,
+      "counted": true,
+      "chars": 2191,
+      "ocr_mean_conf": 94.9,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        195,
+        196,
+        197
+      ]
+    },
+    {
+      "page": 74,
+      "counted": true,
+      "chars": 2398,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        198,
+        199,
+        200
+      ]
+    },
+    {
+      "page": 75,
+      "counted": true,
+      "chars": 2413,
+      "ocr_mean_conf": 94.5,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        201,
+        202,
+        203
+      ]
+    },
+    {
+      "page": 76,
+      "counted": true,
+      "chars": 2301,
+      "ocr_mean_conf": 95.3,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        204,
+        205,
+        206,
+        207
+      ]
+    },
+    {
+      "page": 77,
+      "counted": true,
+      "chars": 2682,
+      "ocr_mean_conf": 95.0,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        208,
+        209,
+        210,
+        211
+      ]
+    },
+    {
+      "page": 78,
+      "counted": true,
+      "chars": 2105,
+      "ocr_mean_conf": 94.4,
+      "chapter_at_start": "XIV",
+      "articles_started": [
+        212,
+        213,
+        214
+      ]
+    },
+    {
+      "page": 79,
+      "counted": true,
+      "chars": 2279,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "XVI",
+      "articles_started": [
+        215,
+        216,
+        217
+      ]
+    },
+    {
+      "page": 80,
+      "counted": true,
+      "chars": 2239,
+      "ocr_mean_conf": 94.2,
+      "chapter_at_start": "XVI",
+      "articles_started": [
+        218,
+        219
+      ]
+    },
+    {
+      "page": 81,
+      "counted": true,
+      "chars": 2488,
+      "ocr_mean_conf": 95.6,
+      "chapter_at_start": "XVII",
+      "articles_started": []
+    },
+    {
+      "page": 82,
+      "counted": true,
+      "chars": 2652,
+      "ocr_mean_conf": 94.3,
+      "chapter_at_start": "XVII",
+      "articles_started": []
+    },
+    {
+      "page": 83,
+      "counted": true,
+      "chars": 1227,
+      "ocr_mean_conf": 93.4,
+      "chapter_at_start": "XVII",
+      "articles_started": [
+        220
+      ]
+    }
+  ],
+  "total_content_chars": 189420,
+  "chapters": {
+    "I": {
+      "title_ocr": "NHỮNG QUY ĐỊNH CHUNG",
+      "first_page": 1,
+      "articles": "1-8"
+    },
+    "II": {
+      "title_ocr": "VIỆC LÀM, TUYẾN DỤNG VÀ QUẦN LÝ LAO ĐỘNG",
+      "first_page": 5,
+      "articles": "9-12"
+    },
+    "III": {
+      "title_ocr": "HỢP ĐÔNG LAO ĐỘNG",
+      "first_page": 6,
+      "articles": "13-58"
+    },
+    "IV": {
+      "title_ocr": "GIÁO DỤC NGHÈ NGHIỆP VÀ PHÁT TRIỀN KỸ NĂNG NGHỆ",
+      "first_page": 23,
+      "articles": "59-62"
+    },
+    "V": {
+      "title_ocr": "ĐÓI THOẠI TẠI NƠI LÀM VIỆC, THƯƠNG LƯỢNG TẬP THẺ, THỎA ƯỚC LAO ĐỘNG TẬP THẺ",
+      "first_page": 25,
+      "articles": "63-89"
+    },
+    "VI": {
+      "title_ocr": "TIỀN LƯƠNG .",
+      "first_page": 35,
+      "articles": "90-104"
+    },
+    "VII": {
+      "title_ocr": "THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHÍ NGƠI",
+      "first_page": 39,
+      "articles": "105-116"
+    },
+    "VIII": {
+      "title_ocr": "KỶ LUẬT LAO ĐỘNG, TRÁCH NHIỆM VẬT CHẤT",
+      "first_page": 43,
+      "articles": "117-131"
+    },
+    "IX": {
+      "title_ocr": "AN TOÀN, VỆ SINH LAO ĐỘNG",
+      "first_page": 48,
+      "articles": "132-134"
+    },
+    "X": {
+      "title_ocr": "NHỮNG QUY ĐỊNH RIÊNG ĐÓI VỚI LAO ĐỘNG NỮ VÀ BẢO ĐẢM BÌNH ĐẲNG GIỚI",
+      "first_page": 49,
+      "articles": "135-142"
+    },
+    "XI": {
+      "title_ocr": "NHỮNG QUY ĐỊNH RIÊNG ĐÔI VỚI LAO ĐỘNG. CHƯA THÀNH NIÊN VÀ MỘT SỐ LAO ĐỘNG KHÁC",
+      "first_page": 52,
+      "articles": "143-167"
+    },
+    "XII": {
+      "title_ocr": "BẢO HIẾM XÃ HỘI, BẢO HIỂM Y TẾ, BẢO HIẾM THÁT NGHIỆP",
+      "first_page": 60,
+      "articles": "168-169"
+    },
+    "XIII": {
+      "title_ocr": "TÔ CHỨC ĐẠI DIỆN NGƯỜI LAO ĐỘNG TẠI CƠ SỞ",
+      "first_page": 61,
+      "articles": "170-178"
+    },
+    "XIV": {
+      "title_ocr": "GIẢI QUYẾT TRANH CHẮP LAO ĐỘNG",
+      "first_page": 65,
+      "articles": "179-211"
+    },
+    "XV": {
+      "title_ocr": "QUẢN LÝ NHÀ NƯỚC VỀ LAO ĐỘNG",
+      "first_page": 78,
+      "articles": "212-213"
+    },
+    "XVI": {
+      "title_ocr": "‹ THANH TRA LAO ĐỘNG, XU LÝ VI PHẠM PHÁP LUẬT VỀ LAO ĐỘNG",
+      "first_page": 78,
+      "articles": "214-217"
+    },
+    "XVII": {
+      "title_ocr": "ĐIỀU KHOẢN THỊ HÀNH",
+      "first_page": 80,
+      "articles": "218-220"
+    }
+  },
+  "chapter_numbering_note": "Số chương gán theo thứ tự xuất hiện của tiêu đề 'Chương ...' vì OCR đọc sai số La Mã; đã kiểm tra đủ 17 chương và Điều 1-220 mỗi Điều xuất hiện đúng một lần.",
+  "structure_check_ok": true
+}
